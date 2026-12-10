@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PJM Market Monitor</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#000;
+    color:white;
+    font-family:Arial,Helvetica,sans-serif;
+    overflow:hidden;
+}
+
+.header{
+    background:#111827;
+    color:#fff;
+    padding:15px 25px;
+    font-size:28px;
+    font-weight:bold;
+    border-bottom:2px solid #333;
+}
+
+.ticker-wrap{
+    width:100%;
+    overflow:hidden;
+    white-space:nowrap;
+    background:#000;
+    padding:30px 0;
+}
+
+.ticker{
+    display:inline-block;
+    padding-left:100%;
+    font-size:54px;
+    font-weight:700;
+    animation:crawl 150s linear infinite;
+}
+
+.item{
+    margin-right:100px;
+}
+
+.green{
+    color:#4ade80;
+}
+
+.blue{
+    color:#60a5fa;
+}
+
+.yellow{
+    color:#facc15;
+}
+
+.red{
+    color:#f87171;
+}
+
+@keyframes crawl{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-100%);
+    }
+}
+
+.footer{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    background:#111827;
+    color:#94a3b8;
+    padding:10px 20px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+PJM MARKET MONITOR
+</div>
+
+<div class="ticker-wrap">
+
+<div class="ticker">
+
+<span class="item">⚡ LOAD <span class="green">105,045 MW</span></span>
+
+<span class="item">📈 PEAK FCST <span class="green">106,960 MW</span></span>
+
+<span class="item">🔮 TOMORROW PEAK <span class="green">105,638 MW</span></span>
+
+<span class="item">💰 RTO LMP <span class="blue">$26.03/MWh</span></span>
+
+<span class="item">🏆 BGE <span class="blue">$34.54</span></span>
+
+<span class
